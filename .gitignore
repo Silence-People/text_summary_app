@@ -1,0 +1,25 @@
+# Model checkpoints and weights (too large for GitHub)
+model_training/results/
+final_model/
+
+# Jupyter
+.ipynb_checkpoints/
+model_training/.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Data files
+model_training/data/
+
+# OS
+.DS_Store
+Thumbs.db
